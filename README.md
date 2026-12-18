@@ -2,7 +2,7 @@
 
 # Hey, I'm Unnati 👋
 
-### QA Engineer · Python Learner · Aspiring AI & Software Builder
+### QA Engineer · Python Developer · Aspiring AI & Software Builder
 
 I enjoy understanding how products work, finding ways to make them better, and turning ideas into useful digital experiences.
 
@@ -57,7 +57,8 @@ I enjoy understanding how products work, finding ways to make them better, and t
 
 | Project | What it is |
 |---|---|
-| [DataAnalystroadmap](https://github.com/unnaatiii/DA.roadmap) | A learning roadmap for exploring full-stack development. |
+| [DataAnalystroadmap](https://github.com/unnaatiii/DA.roadmap) | A learning roadmap for exploring Data analysis. |
+| [SoftwareDeveloperroadmap](https://github.com/unnaatiii/SDE.roadmap) | A learning roadmap for exploring full-stack development. |
 | [Founders-Lense](https://github.com/unnaatiii/Founders-Lense) | A website exploring the stories, decisions and strategies behind companies and their founders. |
 | [Portfolio](https://github.com/unnaatiii/Portfolio) | My personal portfolio website, built with HTML and Tailwind CSS. |
 | [Happy-birthday](https://github.com/unnaatiii/Happy-birthday) | A small personalised birthday webpage for my company's founder. |
